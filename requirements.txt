@@ -1,0 +1,6 @@
+numpy==2.5.1
+scipy==1.18.1
+matplotlib==3.11.1
+PyWavelets==1.9.0
+ruptures==1.1.9
+shtripper-cpp==1.6.3

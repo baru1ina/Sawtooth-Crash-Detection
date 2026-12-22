@@ -1,0 +1,4 @@
+-r requirements.txt
+streamlit>=1.64,<2
+plotly>=6,<8
+filelock>=3.16,<4
